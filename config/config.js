@@ -10,7 +10,7 @@ module.exports = {
   // ("private"). Changed at runtime with .mode, persisted the same way.
   WORK_TYPE: runtimeSettings.get('mode', 'public'),
 
-  ownerNumber: process.env.OWNER_NUMBER || '254754574642', // digits only, with country code, no +
+  ownerNumber: process.env.OWNER_NUMBER || '254743540296', // digits only, with country code, no +
 
   // Display name for the bot, used in messages like the !menu command.
   botName: process.env.BOT_NAME || 'ISAAC-MD',
